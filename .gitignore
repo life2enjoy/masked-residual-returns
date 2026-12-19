@@ -1,0 +1,13 @@
+/*
+!/.gitignore
+!/README.md
+!/README.ko.md
+!/requirements.txt
+!/masked_residual_returns.py
+!/synthetic_data.py
+!/backtest.py
+!/research_diagnostics.py
+!/run_backtest.py
+!/figures/
+/figures/*
+!/figures/synthetic_backtest.png
